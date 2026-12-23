@@ -20,7 +20,7 @@ I'm a founder and commercial operator working across product, technology, strate
 | Product | What it proves |
 | --- | --- |
 | [PlayNet](CASE-STUDIES.md#playnet) | Zero-to-one SaaS product development, audience intelligence, blockchain integration and enterprise commercialization. |
-| [Cultureverse](CASE-STUDIES.md#cultureverse) | Translating immersive technology into a consumer-facing experience for Walmart. |
+| [POC Lab: Cultureverse for Walmart](CASE-STUDIES.md#poc-lab) | Translating immersive technology into a consumer-facing experience for Walmart. |
 
 ## Run the demonstrations
 
@@ -36,4 +36,4 @@ The last command starts an illustrative stdio MCP server; connect it to an MCP-c
 
 ## Scope and privacy
 
-Luxe Berry and OpenWorks are self-contained portfolio prototypes. Membi and Opportunity Agent have separate private application repositories; the public demonstrations are deliberately simplified, synthetic-data examples of their product logic, not copies of their production systems. PlayNet and Cultureverse are documented as commercial case studies, not source-code releases. The examples here do not connect to live marketplaces, employers, contacts, messaging platforms or company systems.
+Luxe Berry and OpenWorks are self-contained portfolio prototypes. Membi and Opportunity Agent have separate private application repositories; the public demonstrations are deliberately simplified, synthetic-data examples of their product logic, not copies of their production systems. PlayNet and POC Lab are documented as commercial case studies, not source-code releases. The examples here do not connect to live marketplaces, employers, contacts, messaging platforms or company systems.
