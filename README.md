@@ -20,7 +20,7 @@ I'm a founder and commercial operator working across product, technology, strate
 | Product | What it proves |
 | --- | --- |
 | [PlayNet](CASE-STUDIES.md#playnet) | Zero-to-one SaaS product development, audience intelligence, blockchain integration and enterprise commercialization. |
-| [POC Lab: Cultureverse for Walmart](CASE-STUDIES.md#poc-lab) | Translating immersive technology into a consumer-facing experience for Walmart. |
+| [POC Lab](CASE-STUDIES.md#poc-lab--immersive-technology--consumer-innovation) | Immersive product development and enterprise commercialization, featuring Cultureverse for Walmart. |
 
 ## Run the demonstrations
 
