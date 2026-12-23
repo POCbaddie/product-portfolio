@@ -16,9 +16,17 @@
 
 *Case study only. Proprietary source code, infrastructure, customer records and commercial contracts are not part of this portfolio.*
 
-## POC Lab
+## POC Lab | Immersive Technology & Consumer Innovation
 
-### Cultureverse for Walmart
+**The venture:** POC Lab was founded to connect emerging technology with consumer culture, creating new ways for brands and audiences to interact through immersive digital experiences.
+
+**Product development:** Built consumer-facing experiences at the intersection of culture, gaming and emerging technology, bringing together creative direction, product strategy and technical delivery.
+
+**Commercialization:** Translated emerging technology into enterprise partnerships and consumer products, aligning brand objectives with audience participation and execution.
+
+**Recognition:** Webby and Shorty award recognition for work in digital experiences.
+
+### Featured product: Cultureverse for Walmart
 
 **[Watch the Cultureverse trailer](https://drive.google.com/file/d/10oRdF6MVGpyF9qYBUFX2w9B9aGtrRWGc/view?usp=sharing)**
 
