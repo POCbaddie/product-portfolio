@@ -35,7 +35,19 @@ A compatible MCP host can also invoke the script with a Python 3 executable and 
 
 **Commercial opportunity:** Candidate-side talent representation, executive search support and evidence-led opportunity intelligence. Validate qualified introductions and interviews rather than raw listing volume.
 
+### Agency New Business edition
+
+**Mandate:** Help agencies identify prospective clients whose emerging business needs match the agency's capabilities, before a formal pitch or brief exists.
+
+**Workflow:** Identify signals such as market expansion, product launches, funding and leadership moves → capture evidence → match the agency's capabilities → formulate a pitch hypothesis → identify a decision-maker role and relationship path → prioritize the next action.
+
+**Public adaptation:** A working browser demonstration using fictional company signals and agency capabilities. The same capability-matching logic is reused; verified business triggers are kept separate from confirmed briefs and unverified signals. Pitch hypotheses and introduction paths are illustrative, not verified opportunities or contacts. The edition does not access live news, CRM or contact data, send outreach, or expose new MCP tools.
+
+**Commercial opportunity:** Business development intelligence for creative, PR, experiential and brand agencies. Validate qualified conversations and pitch opportunities, not lead volume.
+
 ## Membi
+
+**Thoughtful AI**
 
 **Mandate:** Help people move from intention to action through conversational support that adapts to what actually helps them start.
 
