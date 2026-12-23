@@ -35,6 +35,15 @@
       return {...o,matches,fit:Math.round(100*matches.length/o.skills.length),action:o.evidence==="Confirmed vacancy"?"Review role":o.evidence==="Unverified listing"?"Verify employer source":"Research business need"};
     }).sort((a,b)=>b.fit-a.fit || a.id.localeCompare(b.id));
   }
+  const agencyOpportunities=[
+    {id:"AG-A",company:"Cedar & Coast",title:"New market launch",skills:["brand strategy","creative","experiential"],evidence:"Verified business trigger",source:"Fictional company expansion announcement",signal:"The brand announced its entry into a new metropolitan market.",pitch:"Explore a locally relevant launch experience and community partnerships.",target:"Head of Marketing",path:"Illustrative route: former client → brand marketing lead."},
+    {id:"AG-B",company:"Orbit House",title:"Experiential campaign brief",skills:["experiential","creative","partnerships"],evidence:"Confirmed brief",source:"Fictional brand-issued request for proposals",signal:"A brand-issued brief calls for an in-person product experience.",pitch:"Develop a participation-led product experience and partner activation.",target:"Brand Experience Director",path:"Illustrative route: shared production partner → brand experience team."},
+    {id:"AG-C",company:"Vela Collective",title:"Reported funding round",skills:["brand strategy","PR","creative"],evidence:"Unverified signal",source:"Fictional unconfirmed industry report",signal:"A trade publication reports a possible funding round; no primary announcement is recorded.",pitch:"If the report is confirmed, explore an earned-media and brand narrative opportunity.",target:"Communications Lead",path:"No introduction recorded."},
+    {id:"AG-D",company:"Aster Works",title:"Leadership and positioning change",skills:["brand strategy","PR","partnerships"],evidence:"Verified business trigger",source:"Fictional company leadership announcement",signal:"A new commercial leader has been appointed.",pitch:"Research whether the leadership change creates a need for refreshed positioning or partnerships.",target:"Chief Marketing Officer",path:"No introduction recorded."}
+  ];
+  function rankAgency(capabilities,records=agencyOpportunities){
+    return rank(capabilities,records).map(o=>({...o,action:o.fit===0?"No capability match":o.evidence==="Confirmed brief"?"Review brief and qualification criteria":o.evidence==="Verified business trigger"?"Research buying need before outreach":"Verify primary source before pitching"}));
+  }
   const interventions={
     unclear:["Write one sentence defining the desired outcome.","Choose a single visible deliverable."],
     large:["Set a five-minute timer and complete only the first step.","Make the first action take under two minutes."],
@@ -52,6 +61,6 @@
     const action=value>=65&&ready>=50?"Run a supervised pilot":value>=65?"Prepare the workflow first": "Validate demand before automating";
     return {value,ready,action,controls,pilot:"Start with "+workflow+", retain a human approval step and track time saved.",low:Math.round(hours*.2*10)/10,high:Math.round(hours*.4*10)/10};
   }
-  const api={sales,stock,reconcile,opportunities,rank,nextIntervention,feedback,assess};
+  const api={sales,stock,reconcile,opportunities,rank,agencyOpportunities,rankAgency,nextIntervention,feedback,assess};
   if(typeof module!=="undefined")module.exports=api;else root.Portfolio=api;
 })(typeof globalThis!=="undefined"?globalThis:this);
