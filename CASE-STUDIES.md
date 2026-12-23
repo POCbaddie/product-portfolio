@@ -20,7 +20,7 @@
 
 ## Cultureverse
 
-**[Watch the Cultureverse trailer](https://drive.google.com/file/d/10oRdF6MVGpyF9qYBUFX2w9B9aGtrRWGc/view?usp=sharing)** | **[Watch the Cultureverse voting experience video](https://drive.google.com/file/d/1rZMDPpOGNVqEmwYfOHaWYibiiXos0QIk/view?usp=sharing)**
+**[Watch the Cultureverse trailer](https://drive.google.com/file/d/10oRdF6MVGpyF9qYBUFX2w9B9aGtrRWGc/view?usp=sharing)**
 
 **The opportunity:** Create a culturally relevant immersive consumer experience for Walmart, connecting emerging technology with a recognizable consumer brand and an audience-centered experience.
 
