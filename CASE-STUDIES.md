@@ -2,6 +2,8 @@
 
 ## PlayNet
 
+**[Watch the original PlayNet product video](https://drive.google.com/file/d/1QUlACpgwuJt-JhJxoWWsyrEQKr0NrbB5/view?usp=sharing)**
+
 **The opportunity:** Brands investing in digital and immersive experiences needed a way to understand what people did, not merely how many impressions a campaign generated.
 
 **Product:** PlayNet combined participation-led experiences with audience intelligence. The product approach connected digital interactions, challenge-based engagement and attribution into an enterprise-facing platform, with blockchain infrastructure where it served the experience.
