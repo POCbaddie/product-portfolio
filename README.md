@@ -10,7 +10,7 @@ I'm a founder and commercial operator working across product, technology, strate
 
 | Product | Business problem | Evidence |
 | --- | --- | --- |
-| **Luxe Berry** | Multichannel sellers cannot easily reconcile orders, fees, payouts and shared inventory. | [Commerce operations demo](https://pocbaddie.github.io/product-portfolio/#luxe) · [Product brief](PRODUCTS.md#luxe-berry) |
+| **CommerceOps** | Multichannel sellers cannot easily reconcile orders, fees, payouts and shared inventory. | [Commerce operations demo](https://pocbaddie.github.io/product-portfolio/#luxe) · [Product brief](PRODUCTS.md#commerceops) |
 | **Opportunity Agent** | Traditional job search misses business mandates and confuses relevance with verified opportunity. | [Evidence-led matching demo](https://pocbaddie.github.io/product-portfolio/#opportunity) · [Runnable MCP example](opportunity_mcp.py) · [Product brief](PRODUCTS.md#opportunity-agent) |
 | **Membi** | Knowing what to do is not the same as starting. Reminders often fail to adapt when a person gets stuck. | [Adaptive activation demo](https://pocbaddie.github.io/product-portfolio/#membi) · [Product brief](PRODUCTS.md#membi) |
 | **OpenWorks** | Teams adopt AI tools before identifying operational bottlenecks, readiness and measurable value. | [Opportunity assessment demo](https://pocbaddie.github.io/product-portfolio/#openworks) · [Product brief](PRODUCTS.md#openworks) |
@@ -36,4 +36,4 @@ The last command starts an illustrative stdio MCP server; connect it to an MCP-c
 
 ## Scope and privacy
 
-Luxe Berry and OpenWorks are self-contained portfolio prototypes. Membi and Opportunity Agent have separate private application repositories; the public demonstrations are deliberately simplified, synthetic-data examples of their product logic, not copies of their production systems. PlayNet and POC Lab are documented as commercial case studies, not source-code releases. The examples here do not connect to live marketplaces, employers, contacts, messaging platforms or company systems.
+CommerceOps and OpenWorks are self-contained portfolio prototypes. Membi and Opportunity Agent have separate private application repositories; the public demonstrations are deliberately simplified, synthetic-data examples of their product logic, not copies of their production systems. PlayNet and POC Lab are documented as commercial case studies, not source-code releases. The examples here do not connect to live marketplaces, employers, contacts, messaging platforms or company systems.
