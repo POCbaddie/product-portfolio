@@ -1,6 +1,6 @@
 # Product briefs
 
-## Luxe Berry
+## CommerceOps
 
 **Mandate:** Help a small multichannel commerce operator spend less time reconciling sales and more time making decisions about inventory, fulfillment and margin.
 
